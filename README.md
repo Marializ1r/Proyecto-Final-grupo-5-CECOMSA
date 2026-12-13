@@ -28,7 +28,6 @@ https://drive.google.com/file/d/11j3IreKxLzHGSGj7u_jj5zJDL-UXlYcV/view?usp=shari
 
 Descargar topología https://drive.google.com/file/d/11j3IreKxLzHGSGj7u_jj5zJDL-UXlYcV/view?usp=sharing
 
-Enlace visible: https://drive.google.com/file/d/11j3IreKxLzHGSGj7u_jj5zJDL-UXlYcV/view?usp=sharing
 
 | Dato | Detalle |
 | ---- | ------- |
