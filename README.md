@@ -19,17 +19,14 @@ https://drive.google.com/file/d/11j3IreKxLzHGSGj7u_jj5zJDL-UXlYcV/view?usp=shari
 
 ---
 
-## 📥 Descarga de la topología
+ 📥 Descarga de la topología
 
-> Aquí puedes descargar el archivo de la topología del proyecto para abrirlo directamente en tu servidor PNETLab.
 
-**🔗 Enlace de descarga:**
 
-```text
-[Pega aquí el enlace de descarga de la topología]
-```
 
-[![Descargar topología]https://drive.google.com/file/d/11j3IreKxLzHGSGj7u_jj5zJDL-UXlYcV/view?usp=sharing
+
+
+Descargar topología https://drive.google.com/file/d/11j3IreKxLzHGSGj7u_jj5zJDL-UXlYcV/view?usp=sharing
 
 Enlace visible: https://drive.google.com/file/d/11j3IreKxLzHGSGj7u_jj5zJDL-UXlYcV/view?usp=sharing
 
