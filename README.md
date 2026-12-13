@@ -12,7 +12,8 @@
 
 **Grupo MARTES-3-MARIALIZ**
 
-[![Topología de red](imagenes/topologia-pnetlab.jpeg)](imagenes/topologia-pnetlab.jpeg)
+https://drive.google.com/file/d/11j3IreKxLzHGSGj7u_jj5zJDL-UXlYcV/view?usp=sharing
+
 
 </div>
 
@@ -28,9 +29,9 @@
 [Pega aquí el enlace de descarga de la topología]
 ```
 
-[![Descargar topología](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20Descargar%20topolog%C3%ADa-ENLACE_AQU%C3%8D-2E75B6?style=for-the-badge)](PEGA_AQUI_EL_ENLACE)
+[![Descargar topología]https://drive.google.com/file/d/11j3IreKxLzHGSGj7u_jj5zJDL-UXlYcV/view?usp=sharing
 
-Enlace visible: [https://PEGA-AQUI-EL-ENLACE](https://PEGA-AQUI-EL-ENLACE)
+Enlace visible: https://drive.google.com/file/d/11j3IreKxLzHGSGj7u_jj5zJDL-UXlYcV/view?usp=sharing
 
 | Dato | Detalle |
 | ---- | ------- |
@@ -42,7 +43,7 @@ Enlace visible: [https://PEGA-AQUI-EL-ENLACE](https://PEGA-AQUI-EL-ENLACE)
 | **Servidores** | Docker: `kalinet/desktop` (6 servidores) y `kalinet/pc` (SERVER-NFS) |
 | **VPCS** | Incluidos en PNETLab, sin imagen adicional |
 
-> **⚠️ Requisitos para abrirlo:** importar el `.unl` en PNETLab (*Import → Labs*), tener instaladas las imágenes IOL y Docker indicadas, y contar con recursos suficientes para 54 nodos. Los nodos no traen configuración guardada: se aplican los scripts de la carpeta [`configuraciones/`](configuraciones/).
+> **⚠️ Requisitos para abrirlo:** importar el `.unl` en PNETLab (*Import → Labs*), tener instaladas las imágenes IOL y Docker indicadas, y contar con recursos suficientes para 54 nodos. 
 
 ---
 
